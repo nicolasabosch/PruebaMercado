@@ -10,15 +10,15 @@
   },
   "cars": {
     "label": "Patentamientos autos 0 km",
-    "value": 45965,
-    "date": "2026-10-01",
+    "value": 38766,
+    "date": "2026-11-01",
     "maxAgeDays": 75,
-    "previousValue": 50207,
-    "previousDate": "2026-09-01",
-    "monthChange": -8.4,
-    "change": -12,
+    "previousValue": 46072,
+    "previousDate": "2026-10-01",
+    "monthChange": -15.9,
+    "change": 9.3,
     "source": "ACARA",
-    "sourceUrl": "https://parabrisas.perfil.com/noticias/autos/patentamientos-de-octubre-2026-cayo-el-mercado-automotor-y-la-toyota-hilux-volvio-a-liderar-el-ranking.phtml",
-    "note": "Unidades informadas por ACARA para octubre de 2026; baja mensual de 8,4% contra septiembre de 2026 (50.207, cifra revisada) y baja interanual de 12%."
+    "sourceUrl": "https://www.infobae.com/economia/2026/11/30/la-venta-de-autos-0-km-crecieron-casi-10-en-noviembre-respecto-a-2025-la-llamativa-ausencia-entre-los-mas-patentados/",
+    "note": "Unidades informadas por ACARA para noviembre de 2026; baja mensual de 15,9% contra octubre de 2026 (46.072, cifra revisada) y suba interanual de 9,3%."
   }
 }
